@@ -108,7 +108,6 @@ class SIS3DImporter:
                 match = re.search(r"AS_S3D_CONDUITE,([^;]+)", section)
                 if match:
                     conduite_id = match.group(1)
-                    print(section)
                     coords_match = re.findall(r"(\d{10}),(\d{10}),(\d+),", section)
                     if coords_match:
                         coords = []
