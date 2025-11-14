@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/plugins/sis3dimporter" >
+        <file>icon.svg</file>
+    </qresource>
+</RCC>

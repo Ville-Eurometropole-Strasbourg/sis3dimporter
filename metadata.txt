@@ -1,0 +1,29 @@
+[general]
+name=SIS3D Importer
+qgisMinimumVersion=3.0
+description=Import des fichiers SIS3D (assainissement) vers QGIS
+version=1.0
+author=Clément Zitouni, Eurométropole de Strasbourg
+email=Clement.zitouni@strasbourg.eu
+
+about=Plugin pour importer les fichiers SIS3D d'assainissement directement dans QGIS.
+    Crée des couches virtuelles pour :
+    - Chambres (polygones)
+    - Conduites (lignes)
+    - Tampons (points)
+    - Équipements 3D et ponctuels
+
+    Coordonnées en EPSG:3948
+
+category=Vector
+icon=icon.svg
+experimental=False
+deprecated=False
+
+homepage=https://github.com/votre-repo
+tracker=https://github.com/votre-repo/issues
+repository=https://github.com/votre-repo
+
+tags=assainissement,sis3d,eau,réseau
+
+hasProcessingProvider=no
